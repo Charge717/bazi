@@ -124,3 +124,7 @@ This project has undergone two forms of verification. First, 11 fictional birth 
 ## Colophon
 
 > The same mountain split open: hoped for in life as the Great Return, recognized after death as the Great Going Home. This chart asks only that the reckoning be sound, leaving silent whatever fortune or misfortune lies beyond the signs. May whoever opens it know the season, keep humility, and find steady footing as the cycles turn.
+
+## License
+
+Released under the [MIT License](./LICENSE).
